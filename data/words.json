@@ -1,0 +1,790 @@
+{
+ "version": 1,
+ "categories": [
+  {
+   "id": "1gup",
+   "name": "1급",
+   "subtitle": "первый гып · TOPIK I"
+  }
+ ],
+ "topics": [
+  {
+   "id": "food",
+   "name": "Еда",
+   "emoji": "🍞",
+   "category": "1gup"
+  },
+  {
+   "id": "fruits",
+   "name": "Фрукты",
+   "emoji": "🍓",
+   "category": "1gup"
+  },
+  {
+   "id": "drinks",
+   "name": "Напитки",
+   "emoji": "🥛",
+   "category": "1gup"
+  },
+  {
+   "id": "numbers-native",
+   "name": "Числа (корейские)",
+   "emoji": "🔢",
+   "category": "1gup"
+  },
+  {
+   "id": "location",
+   "name": "Где? Местоположение",
+   "emoji": "📍",
+   "category": "1gup"
+  },
+  {
+   "id": "places",
+   "name": "Места в городе",
+   "emoji": "🏙️",
+   "category": "1gup"
+  },
+  {
+   "id": "verbs",
+   "name": "Глаголы действия",
+   "emoji": "🏃",
+   "category": "1gup"
+  }
+ ],
+ "sets": [
+  {
+   "id": "unit-3",
+   "name": "3단원",
+   "hint": "еда, числа, где",
+   "category": "1gup"
+  },
+  {
+   "id": "unit-4",
+   "name": "4단원",
+   "hint": "глаголы, места",
+   "category": "1gup"
+  }
+ ],
+ "words": [
+  {
+   "id": "음식",
+   "ko": "음식",
+   "ru": "еда",
+   "en": "food",
+   "category": "1gup",
+   "topic": "food",
+   "sets": [
+    "unit-3"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "빵",
+   "ko": "빵",
+   "ru": "хлеб",
+   "en": "bread",
+   "category": "1gup",
+   "topic": "food",
+   "sets": [
+    "unit-3"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "샌드위치",
+   "ko": "샌드위치",
+   "ru": "сэндвич",
+   "en": "sandwich",
+   "category": "1gup",
+   "topic": "food",
+   "sets": [
+    "unit-3"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "과일",
+   "ko": "과일",
+   "ru": "фрукты",
+   "en": "fruit",
+   "category": "1gup",
+   "topic": "food",
+   "sets": [
+    "unit-3"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "사과",
+   "ko": "사과",
+   "ru": "яблоко",
+   "en": "apple",
+   "category": "1gup",
+   "topic": "fruits",
+   "sets": [
+    "unit-3"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "딸기",
+   "ko": "딸기",
+   "ru": "клубника",
+   "en": "strawberry",
+   "category": "1gup",
+   "topic": "fruits",
+   "sets": [
+    "unit-3"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "수박",
+   "ko": "수박",
+   "ru": "арбуз",
+   "en": "watermelon",
+   "category": "1gup",
+   "topic": "fruits",
+   "sets": [
+    "unit-3"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "음료수",
+   "ko": "음료수",
+   "ru": "напиток",
+   "en": "drink, beverage",
+   "category": "1gup",
+   "topic": "drinks",
+   "sets": [
+    "unit-3"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "물",
+   "ko": "물",
+   "ru": "вода",
+   "en": "water",
+   "category": "1gup",
+   "topic": "drinks",
+   "sets": [
+    "unit-3"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "우유",
+   "ko": "우유",
+   "ru": "молоко",
+   "en": "milk",
+   "category": "1gup",
+   "topic": "drinks",
+   "sets": [
+    "unit-3"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "커피",
+   "ko": "커피",
+   "ru": "кофе",
+   "en": "coffee",
+   "category": "1gup",
+   "topic": "drinks",
+   "sets": [
+    "unit-3"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "차",
+   "ko": "차",
+   "ru": "чай",
+   "en": "tea",
+   "category": "1gup",
+   "topic": "drinks",
+   "sets": [
+    "unit-3"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "주스",
+   "ko": "주스",
+   "ru": "сок",
+   "en": "juice",
+   "category": "1gup",
+   "topic": "drinks",
+   "sets": [
+    "unit-3"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "하나",
+   "ko": "하나",
+   "ru": "один",
+   "en": "one",
+   "category": "1gup",
+   "topic": "numbers-native",
+   "sets": [
+    "unit-3"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "둘",
+   "ko": "둘",
+   "ru": "два",
+   "en": "two",
+   "category": "1gup",
+   "topic": "numbers-native",
+   "sets": [
+    "unit-3"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "셋",
+   "ko": "셋",
+   "ru": "три",
+   "en": "three",
+   "category": "1gup",
+   "topic": "numbers-native",
+   "sets": [
+    "unit-3"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "넷",
+   "ko": "넷",
+   "ru": "четыре",
+   "en": "four",
+   "category": "1gup",
+   "topic": "numbers-native",
+   "sets": [
+    "unit-3"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "다섯",
+   "ko": "다섯",
+   "ru": "пять",
+   "en": "five",
+   "category": "1gup",
+   "topic": "numbers-native",
+   "sets": [
+    "unit-3"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "여섯",
+   "ko": "여섯",
+   "ru": "шесть",
+   "en": "six",
+   "category": "1gup",
+   "topic": "numbers-native",
+   "sets": [
+    "unit-3"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "일곱",
+   "ko": "일곱",
+   "ru": "семь",
+   "en": "seven",
+   "category": "1gup",
+   "topic": "numbers-native",
+   "sets": [
+    "unit-3"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "여덟",
+   "ko": "여덟",
+   "ru": "восемь",
+   "en": "eight",
+   "category": "1gup",
+   "topic": "numbers-native",
+   "sets": [
+    "unit-3"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "아홉",
+   "ko": "아홉",
+   "ru": "девять",
+   "en": "nine",
+   "category": "1gup",
+   "topic": "numbers-native",
+   "sets": [
+    "unit-3"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "열",
+   "ko": "열",
+   "ru": "десять",
+   "en": "ten",
+   "category": "1gup",
+   "topic": "numbers-native",
+   "sets": [
+    "unit-3"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "여기",
+   "ko": "여기",
+   "ru": "здесь, тут",
+   "en": "here",
+   "category": "1gup",
+   "topic": "location",
+   "sets": [
+    "unit-3"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "거기",
+   "ko": "거기",
+   "ru": "там (около собеседника)",
+   "en": "there",
+   "category": "1gup",
+   "topic": "location",
+   "sets": [
+    "unit-3"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "저기",
+   "ko": "저기",
+   "ru": "вон там (далеко)",
+   "en": "over there",
+   "category": "1gup",
+   "topic": "location",
+   "sets": [
+    "unit-3"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "앞",
+   "ko": "앞",
+   "ru": "перед, спереди",
+   "en": "front",
+   "category": "1gup",
+   "topic": "location",
+   "sets": [
+    "unit-3"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "뒤",
+   "ko": "뒤",
+   "ru": "за, сзади",
+   "en": "back, behind",
+   "category": "1gup",
+   "topic": "location",
+   "sets": [
+    "unit-3"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "옆",
+   "ko": "옆",
+   "ru": "рядом, сбоку",
+   "en": "side, next to",
+   "category": "1gup",
+   "topic": "location",
+   "sets": [
+    "unit-3"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "위",
+   "ko": "위",
+   "ru": "на, наверху",
+   "en": "top, on",
+   "category": "1gup",
+   "topic": "location",
+   "sets": [
+    "unit-3"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "아래(밑)",
+   "ko": "아래(밑)",
+   "ru": "под, внизу",
+   "en": "bottom, under",
+   "category": "1gup",
+   "topic": "location",
+   "sets": [
+    "unit-3"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "안",
+   "ko": "안",
+   "ru": "внутри, в",
+   "en": "inside",
+   "category": "1gup",
+   "topic": "location",
+   "sets": [
+    "unit-3"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "밖",
+   "ko": "밖",
+   "ru": "снаружи, вне",
+   "en": "outside",
+   "category": "1gup",
+   "topic": "location",
+   "sets": [
+    "unit-3"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "보다",
+   "ko": "보다",
+   "ru": "смотреть, видеть",
+   "en": "to see, to watch",
+   "category": "1gup",
+   "topic": "verbs",
+   "sets": [
+    "unit-4"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "좋아하다",
+   "ko": "좋아하다",
+   "ru": "любить, нравиться",
+   "en": "to like",
+   "category": "1gup",
+   "topic": "verbs",
+   "sets": [
+    "unit-4"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "사다",
+   "ko": "사다",
+   "ru": "покупать",
+   "en": "to buy",
+   "category": "1gup",
+   "topic": "verbs",
+   "sets": [
+    "unit-4"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "만나다",
+   "ko": "만나다",
+   "ru": "встречаться",
+   "en": "to meet",
+   "category": "1gup",
+   "topic": "verbs",
+   "sets": [
+    "unit-4"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "먹다",
+   "ko": "먹다",
+   "ru": "есть, кушать",
+   "en": "to eat",
+   "category": "1gup",
+   "topic": "verbs",
+   "sets": [
+    "unit-4"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "아르바이트하다",
+   "ko": "아르바이트하다",
+   "ru": "подрабатывать",
+   "en": "to work part-time",
+   "category": "1gup",
+   "topic": "verbs",
+   "sets": [
+    "unit-4"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "전화하다",
+   "ko": "전화하다",
+   "ru": "звонить",
+   "en": "to call",
+   "category": "1gup",
+   "topic": "verbs",
+   "sets": [
+    "unit-4"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "읽다",
+   "ko": "읽다",
+   "ru": "читать",
+   "en": "to read",
+   "category": "1gup",
+   "topic": "verbs",
+   "sets": [
+    "unit-4"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "일하다",
+   "ko": "일하다",
+   "ru": "работать",
+   "en": "to work",
+   "category": "1gup",
+   "topic": "verbs",
+   "sets": [
+    "unit-4"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "마시다",
+   "ko": "마시다",
+   "ru": "пить",
+   "en": "to drink",
+   "category": "1gup",
+   "topic": "verbs",
+   "sets": [
+    "unit-4"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "공부하다",
+   "ko": "공부하다",
+   "ru": "учиться, заниматься",
+   "en": "to study",
+   "category": "1gup",
+   "topic": "verbs",
+   "sets": [
+    "unit-4"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "배우다",
+   "ko": "배우다",
+   "ru": "учить, изучать",
+   "en": "to learn",
+   "category": "1gup",
+   "topic": "verbs",
+   "sets": [
+    "unit-4"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "운동하다",
+   "ko": "운동하다",
+   "ru": "заниматься спортом",
+   "en": "to exercise",
+   "category": "1gup",
+   "topic": "verbs",
+   "sets": [
+    "unit-4"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "학교",
+   "ko": "학교",
+   "ru": "школа",
+   "en": "school",
+   "category": "1gup",
+   "topic": "places",
+   "sets": [
+    "unit-4"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "병원",
+   "ko": "병원",
+   "ru": "больница",
+   "en": "hospital",
+   "category": "1gup",
+   "topic": "places",
+   "sets": [
+    "unit-4"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "약국",
+   "ko": "약국",
+   "ru": "аптека",
+   "en": "pharmacy",
+   "category": "1gup",
+   "topic": "places",
+   "sets": [
+    "unit-4"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "도서관",
+   "ko": "도서관",
+   "ru": "библиотека",
+   "en": "library",
+   "category": "1gup",
+   "topic": "places",
+   "sets": [
+    "unit-4"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "식당",
+   "ko": "식당",
+   "ru": "столовая, ресторан",
+   "en": "restaurant",
+   "category": "1gup",
+   "topic": "places",
+   "sets": [
+    "unit-4"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "우체국",
+   "ko": "우체국",
+   "ru": "почта",
+   "en": "post office",
+   "category": "1gup",
+   "topic": "places",
+   "sets": [
+    "unit-4"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "영화관",
+   "ko": "영화관",
+   "ru": "кинотеатр",
+   "en": "movie theater",
+   "category": "1gup",
+   "topic": "places",
+   "sets": [
+    "unit-4"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "서점",
+   "ko": "서점",
+   "ru": "книжный магазин",
+   "en": "bookstore",
+   "category": "1gup",
+   "topic": "places",
+   "sets": [
+    "unit-4"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "공원",
+   "ko": "공원",
+   "ru": "парк",
+   "en": "park",
+   "category": "1gup",
+   "topic": "places",
+   "sets": [
+    "unit-4"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "백화점",
+   "ko": "백화점",
+   "ru": "универмаг",
+   "en": "department store",
+   "category": "1gup",
+   "topic": "places",
+   "sets": [
+    "unit-4"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "회사",
+   "ko": "회사",
+   "ru": "компания, фирма",
+   "en": "company",
+   "category": "1gup",
+   "topic": "places",
+   "sets": [
+    "unit-4"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "은행",
+   "ko": "은행",
+   "ru": "банк",
+   "en": "bank",
+   "category": "1gup",
+   "topic": "places",
+   "sets": [
+    "unit-4"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "스포츠 센터",
+   "ko": "스포츠 센터",
+   "ru": "спортивный центр",
+   "en": "sports center",
+   "category": "1gup",
+   "topic": "places",
+   "sets": [
+    "unit-4"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "시장",
+   "ko": "시장",
+   "ru": "рынок",
+   "en": "market",
+   "category": "1gup",
+   "topic": "places",
+   "sets": [
+    "unit-4"
+   ],
+   "priority": 1
+  }
+ ]
+}

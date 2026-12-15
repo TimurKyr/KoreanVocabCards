@@ -180,12 +180,24 @@
     const cPrio = counts(prio);
     const cAll = counts(all);
 
-    const sets = data.sets.map((s) => {
+    const sets = data.sets.filter((s) => s.main).map((s) => {
       const c = counts(deckWords({ kind: "set", id: s.id }));
       return `<button class="tile" data-deck="set:${s.id}">
         <div class="tile-title">${esc(s.name)}</div>
         <div class="tile-sub">${esc(s.hint)}</div>
         <div class="tile-sub">${c.known} / ${c.total}</div>
+        ${bar(c)}
+      </button>`;
+    }).join("");
+
+    const books = data.sets.filter((s) => !s.main).map((s) => {
+      const c = counts(deckWords({ kind: "set", id: s.id }));
+      return `<button class="tile" data-deck="set:${s.id}">
+        <div class="tile-main">
+          <div class="tile-emoji">📘</div>
+          <div class="tile-text"><div class="tile-title">${esc(s.name)}</div><div class="tile-sub">${esc(s.hint)}</div></div>
+          <div class="tile-count">${c.known} / ${c.total}</div>
+        </div>
         ${bar(c)}
       </button>`;
     }).join("");
@@ -232,6 +244,8 @@
         ${bar(cAll)}
       </button>
 
+      ${books ? `<div class="section-title">Словари</div><div class="list">${books}</div>` : ""}
+
       <div class="section-title">Темы</div>
       <div class="list">${topics}</div>
     </div>`;
@@ -249,9 +263,15 @@
     return { kind, id, title: t.name, emoji: t.emoji };
   }
 
+  // Для «Рандома» и больших наборов можно выбрать, сколько карточек брать за раз.
+  const BIG_DECK = 30;
+  function isLimited(deck) {
+    return deck.kind === "random" || deckWords(deck).length > BIG_DECK;
+  }
+
   function sessionCount(deck) {
     const n = filterWords(deckWords(deck), settings.filter).length;
-    if (deck.kind === "random" && settings.randomSize) return Math.min(n, settings.randomSize);
+    if (isLimited(deck) && settings.randomSize) return Math.min(n, settings.randomSize);
     return n;
   }
 
@@ -310,8 +330,8 @@
         ])}
       </div>
 
-      ${isRandom ? `<div class="field">
-        <div class="field-label">Сколько карточек</div>
+      ${isLimited(deck) ? `<div class="field">
+        <div class="field-label">Сколько карточек за раз</div>
         ${seg("randomSize", String(settings.randomSize), [["10", "10"], ["20", "20"], ["50", "50"], ["0", "Все"]])}
       </div>` : ""}
 
@@ -323,7 +343,7 @@
         ])}
       </div>` : ""}
 
-      ${isRandom ? "" : sw("shuffle", settings.shuffle, "Перемешать", "иначе по порядку")}
+      ${isRandom ? "" : sw("shuffle", settings.shuffle, "Перемешать", "иначе по порядку: сначала слова с фото, потом учебник 1A, потом TOPIK")}
 
       <button class="primary" data-act="start" ${n ? "" : "disabled"}>${n ? `Начать · ${words(n)}` : "Нет слов"}</button>
       ${n ? "" : `<p class="note">${settings.filter === "known" ? "Пока нет слов с отметкой «Знаю»." : "Все слова уже отмечены как известные 🎉"}</p>`}
@@ -361,12 +381,8 @@
   function startSession(deck, list) {
     let cards = list || filterWords(deckWords(deck), settings.filter);
     if (!list) {
-      if (deck.kind === "random") {
-        cards = shuffled(cards);
-        if (settings.randomSize) cards = cards.slice(0, settings.randomSize);
-      } else if (settings.shuffle) {
-        cards = shuffled(cards);
-      }
+      if (deck.kind === "random" || settings.shuffle) cards = shuffled(cards);
+      if (isLimited(deck) && settings.randomSize) cards = cards.slice(0, settings.randomSize);
     }
     if (!cards.length) return;
     session = {
@@ -507,6 +523,7 @@
     window.speechSynthesis?.cancel();
     setTimeout(() => {
       busy = false;
+      if (session !== s || screen.name !== "session") return; // сессию закрыли во время анимации
       s.index++;
       s.flipped = false;
       if (s.index >= s.cards.length) go({ name: "summary" });

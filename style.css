@@ -468,3 +468,9 @@ button {
 @media (prefers-reduced-motion: reduce) {
   .card-inner, .card.enter, .tile { transition: none; }
 }
+
+/* Компактные плитки в длинных списках (темы, словари) */
+.list .tile { padding: 12px 14px; }
+.list .tile-emoji { font-size: 24px; }
+.list .tile-title { font-size: 16px; }
+.list .bar { margin-top: 10px; }

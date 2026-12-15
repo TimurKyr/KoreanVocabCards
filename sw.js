@@ -1,5 +1,5 @@
 // Офлайн-режим: сначала сеть (чтобы всегда была свежая версия), без сети — кэш.
-const CACHE = "kvc-v1";
+const CACHE = "kvc-v2";
 const SHELL = [
   "./",
   "index.html",
